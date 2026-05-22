@@ -1,0 +1,8 @@
+{
+  "name": "Mradi wa Ardhi",
+  "description": "A professional AI transaction security agent that stress-tests Kenyan land sales. Upload land deeds, rates, and search certificates to detect forgery, identify backdated documents, query the Kenya Gazette for disputes, and output a detailed risk report.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
